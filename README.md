@@ -1,4 +1,4 @@
-# Mert Yıldız
+# Mert YILDIZ
 
 **Full-Stack Web Developer & SEO / GEO Specialist**
 
