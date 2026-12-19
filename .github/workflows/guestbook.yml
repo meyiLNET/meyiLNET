@@ -1,0 +1,113 @@
+name: Interactive Profile Guestbook
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  sign-guestbook:
+    if: startsWith(github.event.issue.title, 'guestbook') || startsWith(github.event.issue.title, 'Guestbook')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Add guestbook entry to README
+        env:
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import os
+          import re
+          from pathlib import Path
+
+          author = re.sub(r"[^A-Za-z0-9\-]", "", os.environ.get("ISSUE_AUTHOR", "").strip())
+          raw_body = os.environ.get("ISSUE_BODY", "").strip()
+          raw_title = os.environ.get("ISSUE_TITLE", "").strip()
+
+          if not author:
+              raise SystemExit("Invalid author")
+
+          # Fallback to title suffix if body is empty
+          msg = raw_body if raw_body else re.sub(r"^guestbook\s*:?\s*", "", raw_title, flags=re.IGNORECASE)
+          # Strip HTML tags, markdown links/images, and newlines
+          msg = re.sub(r"<[^>]+>", "", msg)
+          msg = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", msg)
+          msg = re.sub(r"\s+", " ", msg).strip()
+          msg = msg.replace("|", "/").replace("`", "'")
+          msg = msg[:140].strip()
+
+          if not msg or "Write your short message here" in msg:
+              msg = "Stopped by to say hi!"
+
+          today = datetime.date.today().isoformat()
+          new_row = f"| [@{author}](https://github.com/{author}) | {msg} | {today} |"
+
+          readme_path = Path("README.md")
+          readme = readme_path.read_text(encoding="utf-8")
+
+          m = re.search(r"<!-- GUESTBOOK:START -->(.*?)<!-- GUESTBOOK:END -->", readme, flags=re.DOTALL)
+          if not m:
+              raise SystemExit("Guestbook markers not found in README.md")
+
+          existing_rows = [
+              line.strip()
+              for line in m.group(1).splitlines()
+              if line.strip().startswith("| [@")
+          ]
+          # Deduplicate if same user signs again, keep latest 10
+          filtered = [r for r in existing_rows if f"[@{author}]" not in r]
+          rows = [new_row] + filtered[:9]
+
+          table = (
+              "<!-- GUESTBOOK:START -->\n"
+              "| Visitor | Note | Date |\n"
+              "| :--- | :--- | :---: |\n"
+              + "\n".join(rows)
+              + "\n<!-- GUESTBOOK:END -->"
+          )
+
+          updated = re.sub(
+              r"<!-- GUESTBOOK:START -->.*?<!-- GUESTBOOK:END -->",
+              table,
+              readme,
+              flags=re.DOTALL,
+          )
+          readme_path.write_text(updated, encoding="utf-8")
+          print(f"Added guestbook entry for @{author}")
+          PY
+
+      - name: Commit and push updated README
+        run: |
+          if ! git diff --quiet README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore(guestbook): add note from @${{ github.event.issue.user.login }}"
+            git push
+          fi
+
+      - name: Thank visitor and close issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `Thanks for signing my guestbook, @${context.payload.issue.user.login}! Your note is now live on [my GitHub profile](https://github.com/meyiLNET).`
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed',
+              state_reason: 'completed'
+            });
