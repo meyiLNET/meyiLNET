@@ -21,6 +21,7 @@ Founder of **[meyiLNET](https://meyil.net)** based in Eskişehir, Türkiye. Buil
 | Repository | What It Does | Links |
 | :--- | :--- | :--- |
 | **[gsc-custom-regex-filters](https://github.com/meyiLNET/gsc-custom-regex-filters)** | Copy-paste **RE2** regex filters for Google Search Console & GA4 (EN & TR) for search intent, AI query discovery, and technical leak audits. | [Live Web Tool](https://meyilnet.github.io/gsc-custom-regex-filters/) · [AI Agent `SKILL.md`](https://github.com/meyiLNET/gsc-custom-regex-filters/blob/main/SKILL.md) · [`patterns.json`](https://github.com/meyiLNET/gsc-custom-regex-filters/blob/main/patterns.json) |
+| **[turkey-cargo-php](https://github.com/meyiLNET/turkey-cargo-php)** | Zero-dependency **PHP 8.2+** SDK & examples for **DHL eCommerce (MNG Kargo)** REST/SOAP API and **Yurtiçi Kargo** KOPS SOAP API (create, ZPL barcode, track, cancel). | [DHL/MNG Example](https://github.com/meyiLNET/turkey-cargo-php/blob/main/examples/dhl-mng-example.php) · [Yurtiçi Example](https://github.com/meyiLNET/turkey-cargo-php/blob/main/examples/yurtici-example.php) |
 
 ---
 
