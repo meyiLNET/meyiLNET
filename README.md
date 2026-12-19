@@ -21,7 +21,7 @@ Founder of **[meyiLNET](https://meyil.net)** based in Eskişehir, Türkiye. Buil
 | Repository | What It Does | Links |
 | :--- | :--- | :--- |
 | **[gsc-custom-regex-filters](https://github.com/meyiLNET/gsc-custom-regex-filters)** | Copy-paste **RE2** regex filters for Google Search Console & GA4 (EN & TR) for search intent, AI query discovery, and technical leak audits. | [Live Web Tool](https://meyilnet.github.io/gsc-custom-regex-filters/) · [AI Agent `SKILL.md`](https://github.com/meyiLNET/gsc-custom-regex-filters/blob/main/SKILL.md) · [`patterns.json`](https://github.com/meyiLNET/gsc-custom-regex-filters/blob/main/patterns.json) |
-| **[turkey-cargo-php](https://github.com/meyiLNET/turkey-cargo-php)** | Zero-dependency **PHP 8.2+** SDK & examples for **DHL (MNG), Yurtiçi, Aras, Sürat & HepsiJET** cargo APIs (create, ZPL barcode, track, cancel). | [TR Docs](https://github.com/meyiLNET/turkey-cargo-php) · [EN Docs](https://github.com/meyiLNET/turkey-cargo-php/blob/main/README.en.md) · [Examples](https://github.com/meyiLNET/turkey-cargo-php/tree/main/examples) |
+| **[turkiye-kargo-api-php](https://github.com/meyiLNET/turkiye-kargo-api-php)** | Zero-dependency **PHP 8.2+** SDK & examples for **DHL (MNG), Yurtiçi, Aras, Sürat & HepsiJET** cargo APIs (create, ZPL barcode, track, cancel). | [TR Docs](https://github.com/meyiLNET/turkiye-kargo-api-php) · [EN Docs](https://github.com/meyiLNET/turkiye-kargo-api-php/blob/main/README.en.md) · [Examples](https://github.com/meyiLNET/turkiye-kargo-api-php/tree/main/examples) |
 
 ---
 
