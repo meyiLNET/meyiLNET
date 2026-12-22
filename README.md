@@ -29,11 +29,11 @@ Founder of **[meyiLNET](https://meyil.net)** based in Eskişehir, Türkiye. Buil
 <sub>Auto-updated daily via GitHub Actions</sub>
 
 <!-- GUIDES:START -->
+- [Cloudflare 522 Hatası Nedir? 6 Adımda Kesin Çözüm](https://meyil.net/cloudflare-522-hatasi-cozumu) `(2026-12-22)`
+- [WordPress 502 Bad Gateway Hatası: 7 Hızlı Çözüm](https://meyil.net/wordpress-502-bad-gateway-hatasi-cozumu) `(2026-12-21)`
+- [Web Sitesinde Yasal Zorunluluklar 2027: ETBİS ve KVKK](https://meyil.net/web-sitesinde-olmasi-gereken-yasal-zorunluluklar-2027) `(2026-12-20)`
 - [WordPress Bellek Limiti Artırma (WP_MEMORY_LIMIT)](https://meyil.net/wordpress-bellek-limiti-artirma-wp-memory-limit) `(2026-11-19)`
 - [WordPress Kritik Hata ve Beyaz Ekran Çözümü](https://meyil.net/wordpress-bu-sitede-kritik-bir-hata-olustu-cozumu) `(2026-11-19)`
-- [Sosyal Medya Görsel Boyutları (2026 Rehberi)](https://meyil.net/sosyal-medya-gorsel-boyutlari-2026-rehberi) `(2026-11-19)`
-- [Subdomain Nedir, Nasıl Açılır? cPanel ve DNS](https://meyil.net/subdomain-nedir-nasil-acilir-ve-ne-ise-yarar) `(2026-11-19)`
-- [Google Benim İşletmem Uzman Tüyoları: Yerel SEO Hakimiyeti](https://meyil.net/google-maps-uzman-tuyolari-yerel-seo-hakimiyeti) `(2026-11-19)`
 <!-- GUIDES:END -->
 
 ---
