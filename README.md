@@ -29,11 +29,11 @@ Founder of **[meyiLNET](https://meyil.net)** based in Eskişehir, Türkiye. Buil
 <sub>Auto-updated daily via GitHub Actions</sub>
 
 <!-- GUIDES:START -->
+- [LiteSpeed Cache WordPress Ayarları: Bozulmadan Hızlan](https://meyil.net/wordpress-litespeed-cache-ayarlari) `(2026-12-28)`
 - [WordPress Dosya Yükleme Boyutu Arttırma: 4 Kesin Yol](https://meyil.net/wordpress-dosya-yukleme-boyutu-arttirma) `(2026-12-27)`
 - [WordPress Admin Paneline Giremiyorum: 7 Kesin Çözüm](https://meyil.net/wordpress-admin-paneline-giremiyorum-cozumu) `(2026-12-26)`
 - [Rank Math SEO Ayarları: 2026 Kurulum ve Optimizasyon](https://meyil.net/rank-math-seo-ayarlari-rehberi) `(2026-12-25)`
 - [WordPress Mixed Content Hatası: 6 Adımda Kesin Çözüm](https://meyil.net/wordpress-mixed-content-hatasi-cozumu) `(2026-12-24)`
-- [WordPress 503 Hatası Nedir? 6 Adımda Kesin Çözüm](https://meyil.net/wordpress-503-hatasi-cozumu) `(2026-12-23)`
 <!-- GUIDES:END -->
 
 ---
