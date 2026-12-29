@@ -22,6 +22,7 @@ Founder of **[meyiLNET](https://meyil.net)** based in Eskişehir, Türkiye. Buil
 | :--- | :--- | :--- |
 | **[gsc-custom-regex-filters](https://github.com/meyiLNET/gsc-custom-regex-filters)** | Copy-paste **RE2** regex filters for Google Search Console & GA4 (EN & TR) for search intent, AI query discovery, and technical leak audits. | [Live Web Tool](https://meyilnet.github.io/gsc-custom-regex-filters/) · [AI Agent `SKILL.md`](https://github.com/meyiLNET/gsc-custom-regex-filters/blob/main/SKILL.md) · [`patterns.json`](https://github.com/meyiLNET/gsc-custom-regex-filters/blob/main/patterns.json) |
 | **[turkiye-kargo-api-php](https://github.com/meyiLNET/turkiye-kargo-api-php)** | Zero-dependency **PHP 8.2+** SDK & examples for **DHL (MNG), Yurtiçi, Aras, Sürat & HepsiJET** cargo APIs (create, ZPL barcode, track, cancel). | [TR Docs](https://github.com/meyiLNET/turkiye-kargo-api-php) · [EN Docs](https://github.com/meyiLNET/turkiye-kargo-api-php/blob/main/README.en.md) · [Examples](https://github.com/meyiLNET/turkiye-kargo-api-php/tree/main/examples) |
+| **[x-algorithm-skill](https://github.com/meyiLNET/x-algorithm-skill)** | AI agent skill for writing and auditing **X (Twitter)** posts, threads, and visual guides using X recommendation mechanics (EN, TR, DE). | [AI Agent `SKILL.md`](https://github.com/meyiLNET/x-algorithm-skill/blob/main/skills/x-algorithm/SKILL.md) · [EN](https://github.com/meyiLNET/x-algorithm-skill/blob/main/README.md) · [TR](https://github.com/meyiLNET/x-algorithm-skill/blob/main/README.tr.md) · [DE](https://github.com/meyiLNET/x-algorithm-skill/blob/main/README.de.md) |
 
 ---
 
@@ -71,3 +72,4 @@ Drop a quick note, say hi, or ask a question about PHP, WordPress, or Technical 
 | **Backend & Core** | PHP 8.2+ (strict types, PSR-4, PDO), MySQL, Vanilla JS, Semantic HTML5, Critical CSS |
 | **Platforms & APIs** | WordPress, WooCommerce, Ticimax XML, Trendyol / Hepsiburada / N11, iyzico / PayTR / Stripe, Gemini & OpenAI APIs |
 | **SEO, GEO & Infra** | Technical SEO, Schema.org JSON-LD, `llms.txt`, Core Web Vitals (99+), Cloudflare, Linux / VPS, cPanel / Plesk |
+
