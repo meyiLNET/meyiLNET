@@ -30,11 +30,11 @@ Founder of **[meyiLNET](https://meyil.net)** based in Eskişehir, Türkiye. Buil
 <sub>Auto-updated daily via GitHub Actions</sub>
 
 <!-- GUIDES:START -->
+- [ERR_TOO_MANY_REDIRECTS WordPress: 6 Adımda Kesin Çözüm](https://meyil.net/err-too-many-redirects-wordpress-cozumu) `(2026-12-31)`
 - [Kurumsal Mailler Gmail Spama Düşüyor: SPF DKIM DMARC](https://meyil.net/kurumsal-mailler-gmail-spama-dusuyor-spf-dkim-dmarc) `(2026-12-30)`
 - [WooCommerce PayTR Kurulumu: iFrame API ve Taksit Ayarı](https://meyil.net/woocommerce-paytr-kurulumu-ve-taksit-tablosu) `(2026-12-30)`
 - [LiteSpeed Cache WordPress Ayarları: Bozulmadan Hızlan](https://meyil.net/wordpress-litespeed-cache-ayarlari) `(2026-12-30)`
 - [WordPress Dosya Yükleme Boyutu Arttırma: 4 Kesin Yol](https://meyil.net/wordpress-dosya-yukleme-boyutu-arttirma) `(2026-12-27)`
-- [WordPress Admin Paneline Giremiyorum: 7 Kesin Çözüm](https://meyil.net/wordpress-admin-paneline-giremiyorum-cozumu) `(2026-12-30)`
 <!-- GUIDES:END -->
 
 ---
