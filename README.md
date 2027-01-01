@@ -30,11 +30,11 @@ Founder of **[meyiLNET](https://meyil.net)** based in Eskişehir, Türkiye. Buil
 <sub>Auto-updated daily via GitHub Actions</sub>
 
 <!-- GUIDES:START -->
+- [llms.txt Nedir, Nasıl Oluşturulur? WP ve PHP Rehberi](https://meyil.net/llms-txt-nedir-nasil-olusturulur) `(2027-01-01)`
+- [WP Mail SMTP Kurulumu: WordPress Mail Gitmiyor Çözüm](https://meyil.net/wp-mail-smtp-kurulumu-wordpress-mail-gitmiyor) `(2027-01-01)`
 - [ERR_TOO_MANY_REDIRECTS WordPress: 6 Adımda Kesin Çözüm](https://meyil.net/err-too-many-redirects-wordpress-cozumu) `(2026-12-31)`
 - [Kurumsal Mailler Gmail Spama Düşüyor: SPF DKIM DMARC](https://meyil.net/kurumsal-mailler-gmail-spama-dusuyor-spf-dkim-dmarc) `(2026-12-30)`
 - [WooCommerce PayTR Kurulumu: iFrame API ve Taksit Ayarı](https://meyil.net/woocommerce-paytr-kurulumu-ve-taksit-tablosu) `(2026-12-30)`
-- [LiteSpeed Cache WordPress Ayarları: Bozulmadan Hızlan](https://meyil.net/wordpress-litespeed-cache-ayarlari) `(2026-12-30)`
-- [WordPress Dosya Yükleme Boyutu Arttırma: 4 Kesin Yol](https://meyil.net/wordpress-dosya-yukleme-boyutu-arttirma) `(2026-12-27)`
 <!-- GUIDES:END -->
 
 ---
